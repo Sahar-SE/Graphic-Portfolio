@@ -43,21 +43,21 @@ This portfolio showcases professional design work including posters, branding, s
 ## 📁 Project Structure
 
 graphic-portfolio/
-│
-├── app/                # App Router pages & layout
-├── components/         # Reusable UI components
-├── lib/                # Helper functions & utilities
-├── styles/             # Global & component styles
-│
-├── firebase.js         # Firebase initialization
-├── FIRESTORE_RULES.txt # Firestore security rules
-│
-├── next.config.js      # Next.js configuration
-├── tailwind.config.js  # Tailwind setup
-├── postcss.config.js   # PostCSS setup
-├── tsconfig.json       # TypeScript configuration
-│
-└── package.json        # Dependencies & scripts
+- │
+- ├── app/                # App Router pages & layout
+- ├── components/         # Reusable UI components
+- ├── lib/                # Helper functions & utilities
+- ├── styles/             # Global & component styles
+- │
+- ├── firebase.js         # Firebase initialization
+- ├── FIRESTORE_RULES.txt # Firestore security rules
+- │
+- ├── next.config.js      # Next.js configuration
+- ├── tailwind.config.js  # Tailwind setup
+- ├── postcss.config.js   # PostCSS setup
+- ├── tsconfig.json       # TypeScript configuration
+- │
+- └── package.json        # Dependencies & scripts
 
 
 ---
