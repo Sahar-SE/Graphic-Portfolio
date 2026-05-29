@@ -42,3 +42,50 @@ This portfolio showcases professional design work including posters, branding, s
 
 ## 📁 Project Structure
 
+graphic-portfolio/
+│
+├── app/                # App Router pages & layout
+├── components/         # Reusable UI components
+├── lib/                # Helper functions & utilities
+├── styles/             # Global & component styles
+│
+├── firebase.js         # Firebase initialization
+├── FIRESTORE_RULES.txt # Firestore security rules
+│
+├── next.config.js      # Next.js configuration
+├── tailwind.config.js  # Tailwind setup
+├── postcss.config.js   # PostCSS setup
+├── tsconfig.json       # TypeScript configuration
+│
+└── package.json        # Dependencies & scripts
+
+
+---
+
+## 📸 Key Components
+
+### **🎥 Video Modal**
+Custom modal for showcasing motion graphics and video-based design work.
+
+### **🧩 Skills Section**
+Dynamically rendered skills with icons and categories.
+
+### **🖼️ Project Gallery**
+Grid-based layout for posters, branding, social media designs, and UI visuals.
+
+---
+
+## 🔧 Installation & Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/Sahar-SE/graphic-portfolio
+
+# Navigate into the project
+cd graphic-portfolio
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
